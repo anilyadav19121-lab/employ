@@ -1,7 +1,7 @@
-import type { NextConfig } from "next";
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  // अगर पहले से कुछ और है तो उसे रहने दें और नीचे वाली लाइन जोड़ें:
+  allowedDevOrigins: ['192.168.0.185'],
+}
 
-const nextConfig: NextConfig = {
-  /* config options here */
-};
-
-export default nextConfig;
+module.exports = nextConfig
